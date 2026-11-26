@@ -12,6 +12,7 @@ body:
         - Muninn (Mac)
         - Ding (Mac)
         - Mylo (iPhone, Android)
+        - Vigrid (iPhone, iPad, Mac)
     validations:
       required: true
   - type: textarea
