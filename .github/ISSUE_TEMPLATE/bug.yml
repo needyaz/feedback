@@ -16,6 +16,7 @@ body:
         - Ding (Mac)
         - Mylo (iPhone, Android)
         - Vigrid (iPhone, iPad, Mac)
+        - Another app (put its name in the title)
     validations:
       required: true
   - type: input
