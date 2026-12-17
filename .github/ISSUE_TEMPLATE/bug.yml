@@ -11,12 +11,15 @@ body:
     attributes:
       label: App
       options:
+        - Another app (put its name in the title)
         - Mímir (Apple TV, iPad, iPhone, Mac)
         - Muninn (Mac)
         - Ding (Mac)
         - Mylo (iPhone, Android)
         - Vigrid (iPhone, iPad, Mac)
-        - Another app (put its name in the title)
+        - Sloshes (iPhone, iPad, Android)
+        - Rún (iPhone, iPad)
+        - Vault (iPhone, iPad)
     validations:
       required: true
   - type: input
